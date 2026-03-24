@@ -26,7 +26,7 @@ public class JFmTeste extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
-        jLblNome = new javax.swing.JLabel();
+        jLblCodigo = new javax.swing.JLabel();
         jLblTipo = new javax.swing.JLabel();
         jCboTipo = new javax.swing.JComboBox<>();
         jTxt = new javax.swing.JTextField();
@@ -35,12 +35,17 @@ public class JFmTeste extends javax.swing.JFrame {
         jBtnInvisivel = new javax.swing.JButton();
         jBtnVisivel = new javax.swing.JButton();
         jBtnLimpar = new javax.swing.JButton();
+        jTxtNome = new javax.swing.JTextField();
+        jLblNome = new javax.swing.JLabel();
+        jTextField1 = new javax.swing.JTextField();
+        jLabel1 = new javax.swing.JLabel();
+        jTextField2 = new javax.swing.JTextField();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        jLblNome.setText("Nome");
+        jLblCodigo.setText("Código");
 
-        jLblTipo.setText("Tipo");
+        jLblTipo.setText("Apelido");
 
         jCboTipo.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Item 1", "Item 2", "Item 3", "Item 4" }));
         jCboTipo.addActionListener(new java.awt.event.ActionListener() {
@@ -90,6 +95,16 @@ public class JFmTeste extends javax.swing.JFrame {
             }
         });
 
+        jTxtNome.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jTxtNomeActionPerformed(evt);
+            }
+        });
+
+        jLblNome.setText("Nome");
+
+        jLabel1.setText("CPF");
+
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
@@ -97,34 +112,57 @@ public class JFmTeste extends javax.swing.JFrame {
             .addGroup(layout.createSequentialGroup()
                 .addContainerGap()
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                        .addComponent(jTxt)
-                        .addComponent(jLblNome)
-                        .addComponent(jLblTipo)
-                        .addComponent(jCboTipo, 0, 137, Short.MAX_VALUE))
                     .addGroup(layout.createSequentialGroup()
-                        .addComponent(jBtnDesabilitar)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jBtnHabilitar)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jBtnInvisivel)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jBtnVisivel))
-                    .addComponent(jBtnLimpar))
-                .addContainerGap(96, Short.MAX_VALUE))
+                        .addComponent(jTxt, javax.swing.GroupLayout.PREFERRED_SIZE, 92, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addComponent(jTxtNome))
+                    .addGroup(layout.createSequentialGroup()
+                        .addComponent(jTextField1, javax.swing.GroupLayout.PREFERRED_SIZE, 176, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(jTextField2))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addGroup(layout.createSequentialGroup()
+                                .addComponent(jLblCodigo)
+                                .addGap(71, 71, 71)
+                                .addComponent(jLblNome))
+                            .addComponent(jCboTipo, javax.swing.GroupLayout.PREFERRED_SIZE, 137, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addGroup(layout.createSequentialGroup()
+                                .addComponent(jBtnDesabilitar)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                .addComponent(jBtnHabilitar)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                .addComponent(jBtnInvisivel)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                .addComponent(jBtnVisivel))
+                            .addComponent(jBtnLimpar)
+                            .addGroup(layout.createSequentialGroup()
+                                .addComponent(jLblTipo)
+                                .addGap(152, 152, 152)
+                                .addComponent(jLabel1)))
+                        .addGap(0, 90, Short.MAX_VALUE)))
+                .addContainerGap())
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
-                .addGap(22, 22, 22)
-                .addComponent(jLblNome)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jTxt, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jLblTipo)
+                .addContainerGap()
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLblCodigo)
+                    .addComponent(jLblNome))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 12, Short.MAX_VALUE)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jTxt, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jTxtNome))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addComponent(jCboTipo, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(31, 31, 31)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLblTipo)
+                    .addComponent(jLabel1))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jTextField1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jTextField2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(47, 47, 47)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(jBtnDesabilitar)
                     .addComponent(jBtnHabilitar)
@@ -132,7 +170,9 @@ public class JFmTeste extends javax.swing.JFrame {
                     .addComponent(jBtnVisivel))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addComponent(jBtnLimpar)
-                .addContainerGap(89, Short.MAX_VALUE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addComponent(jCboTipo, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(49, 49, 49))
         );
 
         pack();
@@ -164,7 +204,7 @@ public class JFmTeste extends javax.swing.JFrame {
         // TODO add your handling code here:
         jTxt.setVisible(false);
         jCboTipo.setVisible(false);
-        jLblNome.setVisible(false);
+        jLblCodigo.setVisible(false);
         jLblTipo.setVisible(false);
         
     }//GEN-LAST:event_jBtnInvisivelActionPerformed
@@ -173,7 +213,7 @@ public class JFmTeste extends javax.swing.JFrame {
         // TODO add your handling code here:
         jTxt.setVisible(true);
         jCboTipo.setVisible(true);
-        jLblNome.setVisible(true);
+        jLblCodigo.setVisible(true);
         jLblTipo.setVisible(true);
     }//GEN-LAST:event_jBtnVisivelActionPerformed
 
@@ -181,6 +221,10 @@ public class JFmTeste extends javax.swing.JFrame {
         // TODO add your handling code here:
         jTxt.setText("");
     }//GEN-LAST:event_jBtnLimparActionPerformed
+
+    private void jTxtNomeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTxtNomeActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_jTxtNomeActionPerformed
 
     /**
      * @param args the command line arguments
@@ -224,8 +268,13 @@ public class JFmTeste extends javax.swing.JFrame {
     private javax.swing.JButton jBtnLimpar;
     private javax.swing.JButton jBtnVisivel;
     private javax.swing.JComboBox<String> jCboTipo;
+    private javax.swing.JLabel jLabel1;
+    private javax.swing.JLabel jLblCodigo;
     private javax.swing.JLabel jLblNome;
     private javax.swing.JLabel jLblTipo;
+    private javax.swing.JTextField jTextField1;
+    private javax.swing.JTextField jTextField2;
     private javax.swing.JTextField jTxt;
+    private javax.swing.JTextField jTxtNome;
     // End of variables declaration//GEN-END:variables
 }
